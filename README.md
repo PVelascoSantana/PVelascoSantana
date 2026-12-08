@@ -10,9 +10,9 @@ Final-year Computer Engineering student at the University of Granada (UGR), inte
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-- Embedded systems & firmware development
+- Microcontrollers
+- Embedded systems
 - C/C++ and systems programming
-- Concurrency & parallel computing
 - Linux & system administration
 - Computer architecture
 
