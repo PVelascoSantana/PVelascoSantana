@@ -1,6 +1,6 @@
 # Pedro Velasco Santana
 
-Final-year Computer Engineering student at the University of Granada (UGR), interested in embedded systems, low-level programming and high-performance computing.
+Final-year Computer Engineering student at the University of Granada (UGR), interested in embedded systems, low-level programming and microcontrollers.
 
 ### Technical interests
 
