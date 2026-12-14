@@ -20,7 +20,7 @@ Final-year Computer Engineering student at the University of Granada (UGR), inte
 
 | Project | Description |
 |---|---|
-| [TErraBuddy](https://github.com/PVelascoSantana/TErraBuddy) | ESP32-based plant monitoring and environmental risk assessment. Built using Spec-Driven Development (SDD). Work in progress.|
+| [TErraBuddy](https://github.com/PVelascoSantana/TErraBuddy) | ESP32-based plant monitoring and environmental risk assessment. Built using Spec-Driven Development (SDD).|
 | [CUDA Neural Inference](https://github.com/PVelascoSantana/cuda-neural-inference) | Neural network inference from scratch with CPU-GPU performance analysis. |
 | [Parallel Mandelbrot](https://github.com/PVelascoSantana/parallel-mandelbrot-set-calculus) | Distributed fractal computation using C and MPI. |
 
